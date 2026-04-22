@@ -8,6 +8,7 @@ import { Alert, Image, ImageBackground, StyleSheet, Text, View } from 'react-nat
 
 export default function Login() {
 
+
     const dados = [
         { email: 'admin@email.com', senha: '123456', nome: 'Administrador', perfil:'Master' },
         { email: 'teste@email.com', senha: 'abc123', nome: 'Teste', perfil:'Cafecom Leite' },
@@ -70,7 +71,6 @@ const style = StyleSheet.create({
         shadowOpacity: 0.7,
         shadowRadius: 10,
         elevation: 50
-
     },
     title: {
         fontSize: 25,
@@ -85,8 +85,6 @@ const style = StyleSheet.create({
         width: 200,
         height: 200,
         resizeMode: 'contain',
-
-
     },
     form: {
         marginTop: 20,

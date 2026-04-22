@@ -42,6 +42,14 @@ export default function TabLayout() {
             >
 
             </Tabs.Screen>
+            <Tabs.Screen
+                name="New11"
+                options={
+                    {
+                        tabBarIcon:({color})=><Feather name="list" color={color} size={20}/>
+                    }
+                }
+            />
 
 
 
